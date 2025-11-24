@@ -1,0 +1,27 @@
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+
+# ML
+tensorflow
+numpy
+pandas
+scikit-learn
+joblib
+
+# RAG
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+groq
+pypdf
+python-dotenv
+
+# Frontend (optional)
+streamlit
+requests
+plotly
+

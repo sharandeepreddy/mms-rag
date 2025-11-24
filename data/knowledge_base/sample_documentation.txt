@@ -1,0 +1,76 @@
+# Sample Technical Documentation for RAG
+
+This is a sample text file that demonstrates the knowledge base structure.
+In production, you should upload actual PDF documents with technical information.
+
+## Rotating Machinery Fault Types
+
+### 1. Normal Operation
+Normal operation is characterized by:
+- Smooth, regular vibration patterns
+- Low amplitude across all frequency ranges
+- No unusual noise or temperature increases
+- Consistent performance metrics
+
+### 2. Bearing Faults
+Bearing faults manifest as:
+- High-frequency vibration components
+- Irregular impact patterns in time domain
+- Spikes at bearing defect frequencies
+- Increased temperature at bearing location
+- Possible causes: wear, contamination, improper lubrication
+- Recommended action: Schedule replacement, check lubrication
+
+### 3. Unbalance Faults
+Unbalance is indicated by:
+- Strong vibration at 1x rotational frequency
+- Radial vibration predominant
+- Phase relationship between measurements
+- Possible causes: mass distribution issues, accumulated debris
+- Recommended action: Balance the rotor, inspect for debris
+
+### 4. Misalignment Faults
+Misalignment shows:
+- Vibration at 1x, 2x, 3x rotational frequencies
+- Axial vibration component
+- Phase differences across bearings
+- Possible causes: installation errors, thermal growth
+- Recommended action: Realign shafts, check mounting
+
+## Diagnostic Procedures
+
+### Initial Assessment
+1. Collect baseline vibration data
+2. Compare with historical trends
+3. Identify dominant frequencies
+4. Check operating conditions
+
+### Advanced Analysis
+1. Perform spectral analysis
+2. Time waveform analysis
+3. Phase analysis
+4. Temperature monitoring
+
+### Safety Considerations
+- Always follow lockout/tagout procedures
+- Wear appropriate PPE
+- Monitor for catastrophic failure signs
+- Plan for emergency shutdown
+
+## Maintenance Recommendations
+
+### Preventive Maintenance
+- Regular vibration monitoring
+- Lubrication schedule adherence
+- Visual inspections
+- Temperature trending
+
+### Corrective Actions
+- Based on fault severity
+- Prioritize safety-critical equipment
+- Plan downtime strategically
+- Document all interventions
+
+---
+
+Note: This is sample content. Replace with actual technical manuals and documentation for your specific machinery.
